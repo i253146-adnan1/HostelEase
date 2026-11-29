@@ -162,8 +162,7 @@ flowchart TB
 - ADR-004 — File storage approach
 - ADR-005 — Dashboard scope (Leave Requests included, Meal Opt-Outs excluded)
 
-## 12. Presentation-Layer Localization Note (VS-23)
+## 12. Presentation-Layer Localization Note (VS-23 — Withdrawn)
 
-- **Warden Dashboard English/Urdu Support (VS-23):** Implemented strictly within the **presentation layer** of the existing layered monolith (`ADR-001`).
-- **Session-Based Preference (`ADR-003`):** The selected Warden Dashboard UI language (`en` default fallback or `ur`) is stored in the existing server-side Django session without adding new database tables, model columns, or migrations (`ADR-002` unchanged), and without introducing any external translation service or new framework.
-- **Scope & Boundaries:** Renders Urdu labels for Warden Dashboard cards and navigation with `dir="rtl"` when `ur` is active, while keeping Dashboard read-only aggregation (`ADR-005`), Student views, and all backend service interfaces unchanged.
+- **Status:** Prototyped and subsequently **withdrawn/removed** (`76c6ba9`) per human review so the UI remains uniform in English (`Final_Report.md` §3).
+- **Preserved Constraints:** No database tables, migrations, or external translation services were added (`ADR-001`–`ADR-005` unchanged).

@@ -105,7 +105,6 @@ The dashboard provides a read-only overview of pending:
 - Complaints
 - Room requests
 - Leave requests
-- English/Urdu language toggle with RTL layout support when Urdu is active (planned in VS-23)
 
 Meal opt-outs have a separate summary view.
 

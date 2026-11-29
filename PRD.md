@@ -106,7 +106,7 @@ Each requirement lists its source (flow, edge cases, decision log row). Decision
 | FR-18 | The system shall allow the warden to record a visitor log entry (visitor name, student visited, purpose, check-in/check-out time); visible only to the warden. | F-09; EC-49; TA feedback (D2 demo) |
 | FR-19 | The system shall allow a student to opt out of a specific meal (breakfast/lunch/dinner) on a future date, cancel it before that date, and the warden to see opt-out counts per date and meal type. | F-10; EC-50, EC-51; TA feedback (D2 demo) |
 | FR-20 | The system shall allow any authenticated Student or Warden to upload, update, or remove their own profile display picture (JPG/JPEG, PNG, or WEBP, up to 2 MB), render circular avatar thumbnails in the navigation/dashboard UI with a clean fallback to initials/default icon when unset, and enforce strict per-user ownership and automatic file cleanup on replacement or removal. | VS-22; Log 31 |
-| FR-21 | The system shall provide a presentation-only English/Urdu language toggle on the Warden Dashboard (persisted via server-side session preference), rendering Urdu labels for Warden Dashboard cards and navigation with RTL layout (`dir="rtl"`) when Urdu is active and falling back cleanly to English without modifying database schemas, student views, or backend business logic. | VS-23; Log 32 |
+| FR-21 | *(Withdrawn — VS-23)* Presentation-only English/Urdu toggle on the Warden Dashboard was prototyped and subsequently withdrawn/removed per human review to keep the UI uniform in English. | VS-23 (Withdrawn); Log 32 |
 
 ## 8. Non-Functional Requirements
 
@@ -612,7 +612,7 @@ These are not decided. Do not treat them as requirements.
 | G-09 Maintain a visitor log | FR-18 |
 | G-10 See meal opt-out counts for planning | FR-19 |
 | G-11 Personalize user profile with a display picture | FR-20 |
-| G-12 View Warden Dashboard in English or Urdu | FR-21 |
+| G-12 View Warden Dashboard in English or Urdu *(Withdrawn — VS-23)* | FR-21 |
 
 **Need to acceptance criteria**
 

@@ -1,7 +1,7 @@
 # HostelEase — Deliverable 4 Implementation Plan
 
 **Document:** `plan.md`  
-**Plan version:** v11 — VS-00 to VS-22 integrated/accepted; VS-23 (Urdu Language Support on Warden Dashboard) added as Not Started  
+**Plan version:** v12 — VS-00 to VS-22 integrated/accepted; VS-23 (Urdu UI) withdrawn after review; Auth Overhaul & Mess Menu Table integrated  
 **Prepared:** 17 November 2026  
 **Submission deadline:** 27 November 2026  
 **Project:** SE-1001 — Introduction to Software Engineering  
@@ -597,8 +597,8 @@ Every slice has a maximum one-working-day allocation. If the slice cannot meet t
 
 ---
 
-### VS-23 — Urdu Language Support on Warden Dashboard
-- **Priority:** Post-integration enhancement (Not Started)
+### VS-23 — Urdu Language Support on Warden Dashboard *(Withdrawn / Rejected)*
+- **Priority:** Post-integration enhancement (Withdrawn after HITL review — commit `76c6ba9`)
 - **Lead:** Adnanullah
 - **Mode:** HITL + AFK
 - **Dependencies:** VS-01, VS-19
@@ -1191,7 +1191,7 @@ The final report must cover:
 | Remaining (VS-05, VS-08, VS-18 to VS-20) | Remaining planned slices | Designated leads | Scheduled / In Progress |
 | VS-21 | UI Enhancement | Adnanullah | Accepted |
 | VS-22 | User Display Picture (Profile Avatar) | Adnanullah | Accepted |
-| VS-23 | Urdu Language Support on Warden Dashboard | Adnanullah | Implemented (Pending HITL Review) |
+| VS-23 | Urdu Language Support on Warden Dashboard | Adnanullah | Rejected / Withdrawn (Removed in `76c6ba9`) |
 
 | Status | Meaning |
 |---|---|
