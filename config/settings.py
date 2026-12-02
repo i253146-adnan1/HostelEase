@@ -91,12 +91,14 @@ MAILERS = {
     },
 }
 
+_WRITABLE_STORAGE_BASE = Path('/tmp/hostelease_storage') if os.environ.get('VERCEL') else BASE_DIR
+
 MEDIA_URL = '/media/'
-MEDIA_ROOT = BASE_DIR / 'media'
+MEDIA_ROOT = _WRITABLE_STORAGE_BASE / 'media'
 
 AUTH_USER_MODEL = 'accounts.User'
 LOGIN_URL = '/accounts/login/'
 LOGIN_REDIRECT_URL = '/accounts/dashboard/'
 LOGOUT_REDIRECT_URL = '/'
 
-PRIVATE_UPLOAD_ROOT = BASE_DIR / 'private_uploads'
+PRIVATE_UPLOAD_ROOT = _WRITABLE_STORAGE_BASE / 'private_uploads'
